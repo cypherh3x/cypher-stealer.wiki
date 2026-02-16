@@ -51,3 +51,21 @@
 - Double-check you sent the **exact amount** to the **correct address**
 - Wait up to **12 hours** (blockchain confirmations)
 - Still missing? Contact support with your **transaction ID**
+
+<div align="center">
+  <br><br>
+  <h1>Builder</h1>
+  <p>
+    <a href="#how-to-build">Building the executable</a> •
+  </p>
+</div>
+
+# 🛠️ How to Build the Executable
+1. Navigate to the **[Builder](https://ospreypr.xyz/dashboard/builder)** page.
+2. **Configure your build:**
+   - Set the executable name
+   - Paste your Discord webhook URL
+   - (Optional) Upload a custom .ico icon
+3. Choose the features you want to include
+4. Click **Compile Build**  
+   → The file compiles automatically and downloads when finished
