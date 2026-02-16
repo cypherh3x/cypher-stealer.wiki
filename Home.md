@@ -48,7 +48,7 @@
 
 ### Troubleshooting – Subscription not received?
 - Double-check you sent the **exact amount** to the **correct address**
-- Wait up to **12 hours** (blockchain confirmations)
+- Wait up to **2 hours** (blockchain confirmations)
 - Still missing? Contact support with your **transaction ID**
 
 <div align="center">
