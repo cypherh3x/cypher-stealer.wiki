@@ -1,10 +1,41 @@
-## 💎 How to Buy or Upgrade a Subscription
-1. Go to **Settings** and scroll to the **Upgrade Subscription** card.
-2. Select subscription type, duration, and payment method (BTC, ETH, SOL).
-3. Click **Purchase Now** — a popup shows the wallet address and exact amount.
-4. Send the payment. Subscription activates automatically after blockchain confirmation.
+<div align="center">
+  <img src="https://i.imgur.com/h3kf5BP.png">
+  <br><br>
+  <h1>Subscriptions Wiki</h1>
+  <p>
+    <a href="#subscription-differences">Differences</a> •
+    <a href="#how-to-buy">Buy / Upgrade</a> •
+    <a href="#screenshots">Screenshots</a>
+  </p>
+</div>
 
-### What if I don’t receive my subscription?
-- Verify you sent the **exact amount** to the correct wallet.
-- Confirmations may take time — wait up to **12 hours**.
-- Still missing? Contact support with your transaction ID.
+# ⚡ Subscription Differences
+
+| Feature              | Free 🆓 | Premium 💥 | Ultimate 👑 |
+|----------------------|---------|------------|-------------|
+| Discord Token        | ✅     | ✅        | ✅         |
+| System Info          | ✅     | ✅        | ✅         |
+| Screenshot           | ✅     | ✅        | ✅         |
+| IP Address           | ✅     | ✅        | ✅         |
+| Wi-Fi Passwords      | ✅     | ✅        | ✅         |
+| Clipboard            | ✅     | ✅        | ✅         |
+| Browser Autofills    | ❌     | ✅        | ✅         |
+| Common Files         | ❌     | ✅        | ✅         |
+| Game Launchers       | ❌     | ✅        | ✅         |
+| Browser Passwords    | ❌     | ❌        | ✅         |
+| Browser Cookies      | ❌     | ❌        | ✅         |
+| Crypto Wallets       | ❌     | ❌        | ✅         |
+
+**Supported game launchers:** Steam, Minecraft, Epic Games, Riot Games, Ubisoft
+
+## 💎 How to Buy or Upgrade
+
+1. Open **Settings** → scroll to **Upgrade Subscription**
+2. Choose type, duration & payment method (BTC, ETH, SOL)
+3. Click **Purchase Now** — popup shows wallet address + exact amount
+4. Send payment → subscription activates automatically after confirmation
+
+### Troubleshooting – Subscription not received?
+- Double-check you sent the **exact amount** to the **correct address**
+- Wait up to **12 hours** (blockchain confirmations)
+- Still missing? Contact support with your **transaction ID**
