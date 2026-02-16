@@ -2,10 +2,10 @@
   <img src="https://i.imgur.com/h3kf5BP.png">
   <br><br>
   <h1>Project Cypher's Wiki</h1>
-  <p>
-    <a href="#getting-started">Getting started</a> •
-    <a href="#Subscriptions">Subscriptions</a> 
-  </p>
+<p align="center">
+  <strong><a href="#getting-started">🚀 Getting Started</a></strong> •
+  <strong><a href="#subscriptions">💎 Subscriptions</a></strong>
+</p>
 </div>
 
 # 🚀 Getting Started
