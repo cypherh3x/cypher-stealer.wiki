@@ -2,10 +2,10 @@
   <img src="https://i.imgur.com/h3kf5BP.png">
   <br><br>
   <h1>Project Cypher's Wiki</h1>
-<p align="center">
-  <strong><a href="#getting-started">🚀 Getting Started</a></strong> •
-  <strong><a href="#subscriptions">💎 Subscriptions</a></strong>
-</p>
+  <p align="center" style="font-size: 1.1em; font-weight: 500; margin: 20px 0;">
+    <strong><a href="#getting-started">🚀 Getting Started</a></strong> •
+    <strong><a href="#subscriptions">💎 Subscriptions</a></strong>
+  </p>
 </div>
 
 # 🚀 Getting Started
@@ -14,10 +14,9 @@
 <div align="center">
   <br><br>
   <h1>Subscriptions</h1>
-  <p>
-    <a href="#subscription-differences">Differences</a> •
-    <a href="#how-to-buy">Buy / Upgrade</a> •
-    <a href="#screenshots">Screenshots</a>
+  <p align="center" style="font-size: 1.1em; font-weight: 500; margin: 20px 0;">
+    <strong><a href="#subscription-differences">⚡ Differences</a> •</strong>
+    <strong><a href="#how-to-buy">💎 Buy / Upgrade</a></strong>
   </p>
 </div>
 
@@ -55,8 +54,8 @@
 <div align="center">
   <br><br>
   <h1>Builder</h1>
-  <p>
-    <a href="#how-to-build">Building the executable</a> •
+  <p align="center" style="font-size: 1.1em; font-weight: 500; margin: 20px 0;">
+    <strong><a href="#how-to-build">⚡ Building Executable</a></strong>
   </p>
 </div>
 
